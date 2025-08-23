@@ -13,10 +13,8 @@ class Solution:
                 if stack and stack[-1] == seen[c]:
                     stack.pop()
                 else:
-                    stack.append(c)
+                    return False
+            else:
+                stack.append(c)
 
         return True if not stack else False
-
-s = "[(])"
-so = Solution()
-print(so.isValid(s))
